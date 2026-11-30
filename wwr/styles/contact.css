@@ -16,6 +16,18 @@
 body {
     font-family: var(--body-font);
     color: var(--accent2-color);
+    text-align: center;
+}
+
+header {
+    display: block;
+    border: 1px solid;
+    text-align: center;
+    background-color: #D8C6FA;
+}
+
+.contact {
+    display: grid;
 }
 
 header,
@@ -33,6 +45,10 @@ p,
 article {
     margin: 16px;
     padding: 8px;
+}
+
+P {
+    text-align: center;
 }
 
 .socialmedia a {
@@ -130,4 +146,19 @@ footer {
     display: flex;
     align-items: center;
     justify-content: space-between;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    width: 650px;
+    margin: 10px auto;
+}
+
+/* Contact Form */
+.contact-form {
+    width: 100px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
 }
