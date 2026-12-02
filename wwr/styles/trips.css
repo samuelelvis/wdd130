@@ -1,0 +1,18 @@
+:root {
+    --primary-color: white;
+    --secondary-color: red;
+    --accent1-color: skyblue;
+    --accent2-color: #000;
+    --heading-font: "Times New Roman", serif;
+    --body-font: arial, sans-serif;
+}
+
+header {
+    color: var(--accent2-color)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
