@@ -16,3 +16,114 @@ header {
     padding: 0;
     box-sizing: border-box;
 }
+
+header,
+main,
+footer {
+    width: 840px;
+    padding: 20px;
+}
+
+footer img {
+    border-bottom: 50px;
+}
+
+h1,
+h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+table,
+th,
+td {
+    border: 1px solid;
+    border-collapse: collapse;
+    border-style: inset;
+}
+
+td,
+th {
+    padding: 25px;
+    text-align: left;
+    border-style: outset;
+}
+
+tr:hover {
+    background-color: var(--accent1-color);
+}
+
+p {
+    margin: 16px;
+    padding: 8px;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+section p {
+    margin-top: 30px;
+}
+
+h1 {
+    position: relative;
+    top: 20px;
+    width: 100%;
+    padding: 8px;
+    text-align: center;
+    opacity: 0.7;
+    background-color: var(--accent1-color);
+    color: #fff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 120px 1fr 1fr;
+    align-items: center;
+
+}
+
+.flex {
+    display: flex;
+    justify-content: space-around;
+}
+
+.cap {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20PX
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.media {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.raft {
+    display: grid;
+    grid-template-columns: 120px 1fr 1fr;
+    /*justify-content: center;
+    align-items: center;*/
+}
+
+.fig {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 35px;
+    width: 650px;
+    margin: 10px auto;
+}
+
+figcaption {
+    text-align: center;
+}
